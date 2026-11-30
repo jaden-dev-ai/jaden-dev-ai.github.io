@@ -1,3 +1,3 @@
 # jaden-dev-ai
 
-- [여기주차](hereparked/)
+- [차자요](hereparked/) — 주차 층 자동 기록 앱
